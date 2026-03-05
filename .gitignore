@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+myenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+nohup.out
+output.log
+
+# Generated certificates and keys
+*.crt
+*.key
+*.pem
+*.csr
+*.p7b
+*.der
+*.vcj
+*.srl
+
+# Config (users create from example)
+config.yaml
+
+# OS
+.DS_Store
+Thumbs.db

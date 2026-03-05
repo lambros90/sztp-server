@@ -1,0 +1,11 @@
+services:
+  sztp-server:
+    build: .
+    ports:
+      - "7000:7000"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - ./certificates:/app/certificates:ro
+      - ./vouchers:/app/vouchers:ro
+      - ./examples:/app/examples:ro
+    restart: unless-stopped

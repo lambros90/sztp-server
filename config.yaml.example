@@ -1,0 +1,35 @@
+# sZTP Server Configuration
+# Copy this file to config.yaml and update the values for your environment.
+
+server:
+  host: "0.0.0.0"
+  port: 7000
+
+tls:
+  cert: "certificates/tls/server.crt"
+  key: "certificates/tls/server.key"
+  client_ca: "certificates/cisco/sudi-ca-chain.pem"
+
+owner:
+  cert: "certificates/owner/owner.cert"
+  key: "certificates/owner/owner.key"
+  pdc: "certificates/owner/pdc.cert"
+
+voucher:
+  # Path to the Ownership Voucher (.vcj) file for the device.
+  # Use the device serial number as the filename.
+  path: "vouchers/SERIAL123.vcj"
+
+cms:
+  sign_onboarding_info: true
+  sign_redirect_info: true
+  encrypt: false
+
+redirect:
+  # Number of redirect responses before serving onboarding info.
+  # Set to 0 to serve onboarding info directly (no redirects).
+  count: 0
+
+onboarding:
+  # Path to the onboarding information JSON file.
+  info: "examples/onboarding-config-only.json"

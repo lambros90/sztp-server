@@ -1,0 +1,19 @@
+{
+  "ietf-sztp-conveyed-info:onboarding-information": {
+    "boot-image": {
+      "os-name": "IOS-XR",
+      "os-version": "25.1.1",
+      "download-uri": [
+        "http://10.0.0.10/images/8000-x64-25.1.1.iso"
+      ],
+      "image-verification": [
+        {
+          "hash-algorithm": "ietf-sztp-conveyed-info:sha-256",
+          "hash-value": "PUT_SHA256_HASH_HERE"
+        }
+      ]
+    },
+    "configuration-handling": "merge",
+    "configuration-file": "examples/day1-config.cfg"
+  }
+}

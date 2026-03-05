@@ -1,0 +1,6 @@
+{
+  "ietf-sztp-conveyed-info:onboarding-information": {
+    "configuration-handling": "merge",
+    "configuration-file": "examples/day1-config.cfg"
+  }
+}

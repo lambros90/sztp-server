@@ -1,0 +1,4 @@
+flask>=3.0,<4.0
+pyopenssl>=24.0
+cryptography>=42.0
+pyyaml>=6.0
